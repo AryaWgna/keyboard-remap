@@ -8,6 +8,7 @@ Persistent
 ;     (tombol '[' di keyboard laptop tetap normal setelah Interception aktif & restart)
 ;   - Blokir Volume_Mute yang ikut terpicu saat menekan Left Ctrl
 ;   - Remap/blokir Browser_Back yang terpicu oleh Right Ctrl
+;   - Remap Browser_Search (Fn+F5 eksternal) -> Volume_Down
 ; Di-run otomatis via Startup folder
 
 ; =============================================================================
@@ -129,3 +130,8 @@ SendRealMute() {
     }
     Send("{Volume_Mute}")
 }
+
+; =============================================================================
+; 5. Remap Fn+F5 eksternal (mengirim Browser_Search / VK 0xAA) -> Volume_Down
+; =============================================================================
+Browser_Search::Volume_Down

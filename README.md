@@ -13,6 +13,7 @@ Remap saat ini dilakukan lewat script **AutoHotkey v2** (tidak menyentuh registr
   - Blokir tombol `[` (`sc01A`) **khusus keyboard eksternal** lewat **Interception + AutoHotInterception** (tombol `[` di laptop tetap normal setelah driver Interception dipasang & restart; sebelum restart otomatis fallback ke blokir global + shortcut `Ctrl+Alt+]` untuk `[` dan `Ctrl+Alt+Shift+]` untuk `{`)
   - Blokir `Volume_Mute` yang ikut terpicu saat tekan `LCtrl` di keyboard eksternal
   - Remap/blokir `Browser_Back` yang terpicu oleh `RCtrl` di keyboard eksternal
+  - Remap `Browser_Search` (`Fn+F5` keyboard eksternal) menjadi `Volume_Down`
 - Berjalan otomatis saat login (shortcut di folder Startup Windows)
 - Tidak perlu restart, tidak butuh admin, mudah dihentikan
 - Ikon hijau "H" muncul di system tray saat aktif
