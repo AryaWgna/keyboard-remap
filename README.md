@@ -8,7 +8,7 @@ memetakan tombol **Ctrl kanan** agar bertindak persis seperti Ctrl kiri.
 Remap saat ini dilakukan lewat script **AutoHotkey v2** (tidak menyentuh registry):
 
 - File script: `rightctrl-as-leftctrl.ahk`
-- Isi script : `RCtrl::LCtrl`
+- Fungsi utama: `RCtrl::LCtrl` + workaround keyboard eksternal (blokir `Volume_Mute` saat tekan `LCtrl`, serta remap `Browser_Back` menjadi `LCtrl`)
 - Berjalan otomatis saat login (shortcut di folder Startup Windows)
 - Tidak perlu restart, tidak butuh admin, mudah dihentikan
 - Ikon hijau "H" muncul di system tray saat aktif
